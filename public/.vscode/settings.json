@@ -1,0 +1,23 @@
+{
+  "iconify.intelliSense.attributes": ["icon", "name"],
+  "iconify.intelliSense.enableSvgPreview": true,
+  "iconify.intelliSense.enableCompletion": true,
+
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+
+  "files.associations": {
+    "*.vue": "vue"
+  },
+
+  "tailwindCSS.includeLanguages": {
+    "vue": "html",
+    "vue-html": "html"
+  },
+
+  "eslint.validate": ["vue", "javascript", "typescript"],
+  "eslint.run": "onType",
+
+  "editor.minimap.enabled": false
+}
